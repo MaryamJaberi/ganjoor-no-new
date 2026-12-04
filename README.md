@@ -22,8 +22,8 @@ https://maryamjaberi.github.io/ganjoor-no/
 ## Project docs
 
 - [STATUS.md](STATUS.md) — what works, what is half-done, known bugs (English)
-- [GOALS.md](GOALS.md) — **draft**, proposed by Claude, not yet approved by Maryam
-- [ROADMAP.md](ROADMAP.md) — placeholder until GOALS.md is approved
+- [GOALS.md](GOALS.md) — goals (approved 2026-12-04)
+- [ROADMAP.md](ROADMAP.md) — milestones and issues with effort estimates
 - [DATA.md](DATA.md) — data sources and which tool reads which data (Persian)
 - [docs/project-brief.fa.md](docs/project-brief.fa.md) — goal, final decisions (Persian)
 - [docs/viz-rules.fa.md](docs/viz-rules.fa.md) — visualization rules, the single source (Persian)
