@@ -394,7 +394,7 @@ async function home() {
           <header class="g-pane-head">
             <div class="g-pane-title-group">
               <div class="g-pane-meta">
-                <h3 class="g-pg-title">هم‌عصران و خط زمان ۲۴۲ شاعر</h3>
+                <h3 class="g-pg-title">هم‌عصران و خط زمان شاعران</h3>
               </div>
               <p class="g-pg-lead">کدام شاعران در یک دوره تاریخی زیسته‌اند و چه دادوستدی با هم داشتند؟ معاصران هر قرن را روی خط زمان بیابید.</p>
             </div>
@@ -511,7 +511,7 @@ async function home() {
               <div class="g-pane-meta">
                 <h3 class="g-pg-title">مردمان شعر و تبارنامه شاهنامه</h3>
               </div>
-              <p class="g-pg-lead">تبارشناسی ۶۶۲ شخصیت اساطیری و تاریخی، پیوندهای خویشاوندی، خون‌خواهی‌ها و نبردهای بزرگ شاهنامه فردوسی با ابیات گواه.</p>
+              <p class="g-pg-lead">تبارشناسی شخصیت‌های اساطیری و تاریخی، پیوندهای خویشاوندی، خون‌خواهی‌ها و نبردهای بزرگ شاهنامه فردوسی با ابیات گواه.</p>
             </div>
             <a class="g-btn g-btn-primary g-pane-cta" href="#/people">مشاهده تبارنامه ➜</a>
           </header>
@@ -588,11 +588,11 @@ async function home() {
                 </div>
                 <div style="font-size:0.78rem; color:var(--muted); font-weight:700;">اقمار استعاری و تشبیه‌ها (روی هر قمر بزنید):</div>
                 <div class="g-orbit-satellites" id="g-metaphor-tags">
-                  <button class="g-sat-bubble active" data-idx="0">کمند صیاد <span class="g-sat-bubble-freq">۷۴٪</span></button>
-                  <button class="g-sat-bubble" data-idx="1">شب تار و یلدا <span class="g-sat-bubble-freq">۶۲٪</span></button>
-                  <button class="g-sat-bubble" data-idx="2">مشک تاتار <span class="g-sat-bubble-freq">۵۸٪</span></button>
-                  <button class="g-sat-bubble" data-idx="3">دام بلا <span class="g-sat-bubble-freq">۴۵٪</span></button>
-                  <button class="g-sat-bubble" data-idx="4">سنبل خوشبو <span class="g-sat-bubble-freq">۳۹٪</span></button>
+                  <button class="g-sat-bubble active" data-idx="0">کمند صیاد</button>
+                  <button class="g-sat-bubble" data-idx="1">شب تار و یلدا</button>
+                  <button class="g-sat-bubble" data-idx="2">مشک تاتار</button>
+                  <button class="g-sat-bubble" data-idx="3">دام بلا</button>
+                  <button class="g-sat-bubble" data-idx="4">سنبل خوشبو</button>
                 </div>
               </div>
 
@@ -627,33 +627,9 @@ async function home() {
                 <button class="g-dev-chip" data-w="mey">واژه «می / باده»</button>
                 <button class="g-dev-chip" data-w="gham">واژه «غم»</button>
               </div>
-              <div class="g-word-stat-card">
-                <div class="g-word-bars" id="g-word-bars">
-                  <div class="g-w-bar-row">
-                    <span>مولانا <small style="color:var(--muted); font-size:0.75rem;">(سبک عراقی)</small></span>
-                    <div class="g-w-bar-track"><div class="g-w-bar-fill" style="width: 95%;"></div></div>
-                    <bdi>۶,۴۳۰</bdi>
-                  </div>
-                  <div class="g-w-bar-row">
-                    <span>سعدی <small style="color:var(--muted); font-size:0.75rem;">(سبک عراقی)</small></span>
-                    <div class="g-w-bar-track"><div class="g-w-bar-fill" style="width: 45%;"></div></div>
-                    <bdi>۱,۱۸۰</bdi>
-                  </div>
-                  <div class="g-w-bar-row">
-                    <span>حافظ <small style="color:var(--muted); font-size:0.75rem;">(سبک عراقی)</small></span>
-                    <div class="g-w-bar-track"><div class="g-w-bar-fill" style="width: 30%;"></div></div>
-                    <bdi>۲۶۵</bdi>
-                  </div>
-                  <div class="g-w-bar-row">
-                    <span>فردوسی <small style="color:var(--muted); font-size:0.75rem;">(سبک خراسانی)</small></span>
-                    <div class="g-w-bar-track"><div class="g-w-bar-fill" style="width: 10%;"></div></div>
-                    <bdi>۴۲</bdi>
-                  </div>
-                </div>
-              </div>
-              <div style="text-align:center; font-size:0.85rem; color:var(--muted);" id="g-word-insight">
-                مولانا با ۶۴۳۰ بار کاربرد واژه «عشق»، پیشتاز بی‌رقیب این مفهوم در ادب فارسی است.
-              </div>
+              <p style="text-align:center; font-size:0.85rem; color:var(--muted); margin:0;">
+                یک واژه را انتخاب کنید تا جست‌وجوی آن در همهٔ شعرهای گنجور باز شود.
+              </p>
             </div>
           </div>
         </div>
@@ -692,7 +668,7 @@ async function home() {
                   «به بلخ اندر ندانستیم شکر نعمت ایزد»<br>
                   «ز سر تا پای چون شکر به نعمت در نهان بودم»
                 </p>
-                <small style="color:var(--muted); display:block; margin-top:6px;">آغاز هجرت بزرگ در سال ۴۳۷ هجری قمری · مسافت طی‌شده: ۱۲۰۰ فرسنگ</small>
+                <small style="color:var(--muted); display:block; margin-top:6px;">آغاز هجرت بزرگ در سال ۴۳۷ هجری قمری</small>
               </div>
             </div>
           </div>
@@ -1101,40 +1077,40 @@ async function home() {
       name: "زلف و گیسو",
       core: "زلف",
       satellites: [
-        { label: "کمند صیاد", freq: "۷۴٪", quote: "«تاب بنفشه می‌دهد طرّهٔ <strong>مشک‌سای</strong> تو»<br>«پردهٔ غنچه می‌درد خندهٔ <strong>دلگشای</strong> تو»", poet: "حافظ شیرازی" },
-        { label: "شب تار و یلدا", freq: "۶۲٪", quote: "«شبی گیسو فروهشته به دامن / پلاسین معجر و قیرینه گرزن»", poet: "منوچهری دامغانی" },
-        { label: "مشک تاتار", freq: "۵۸٪", quote: "«دوش سودای رخش گفتم به زلفش بازگو / بوی مشک از طره‌اش بر جان سودازده ریخت»", poet: "عطار نیشابوری" },
-        { label: "دام بلا", freq: "۴۵٪", quote: "«مرا عهدیست با جانان که تا جان در بدن دارم / هواداران کویش را چو جان خویشتن دارم»", poet: "حافظ شیرازی" },
-        { label: "سنبل خوشبو", freq: "۳۹٪", quote: "«سنبل زلفین او بوی گلاب آورد / نرگس فتان او راه خواب آورد»", poet: "سعدی شیرازی" },
+        { label: "کمند صیاد", quote: "«تاب بنفشه می‌دهد طرّهٔ <strong>مشک‌سای</strong> تو»<br>«پردهٔ غنچه می‌درد خندهٔ <strong>دلگشای</strong> تو»", poet: "حافظ شیرازی" },
+        { label: "شب تار و یلدا", quote: "«شبی گیسو فروهشته به دامن / پلاسین معجر و قیرینه گرزن»", poet: "منوچهری دامغانی" },
+        { label: "مشک تاتار", quote: "«دوش سودای رخش گفتم به زلفش بازگو / بوی مشک از طره‌اش بر جان سودازده ریخت»", poet: "عطار نیشابوری" },
+        { label: "دام بلا", quote: "«مرا عهدیست با جانان که تا جان در بدن دارم / هواداران کویش را چو جان خویشتن دارم»", poet: "حافظ شیرازی" },
+        { label: "سنبل خوشبو", quote: "«سنبل زلفین او بوی گلاب آورد / نرگس فتان او راه خواب آورد»", poet: "سعدی شیرازی" },
       ]
     },
     lab: {
       name: "لب و دهان",
       core: "لب",
       satellites: [
-        { label: "لعل بدخشان", freq: "۸۲٪", quote: "«<strong>لب لعل</strong> و خط مشکین چو آنش هست و اینش هست / بنازم دلبر خود را که حسنش آن و این دارد»", poet: "حافظ شیرازی" },
-        { label: "پسته خندان", freq: "۶۸٪", quote: "«لب خندان تو پسته شکسته‌ست / به لب شکر طوطیان بسته‌ست»", poet: "نظامی گنجوی" },
-        { label: "آب حیات خضر", freq: "۵۴٪", quote: "«لب لعلت که نقد جان در او هست / عجب سرچشمه حیوان در او هست»", poet: "سعدی شیرازی" },
-        { label: "یاقوت مذاب", freq: "۴۱٪", quote: "«می‌نوش ز دست مهوشان دلخواه / کز لعل لبش روان شود آب حیات»", poet: "خیام نیشابوری" },
+        { label: "لعل بدخشان", quote: "«<strong>لب لعل</strong> و خط مشکین چو آنش هست و اینش هست / بنازم دلبر خود را که حسنش آن و این دارد»", poet: "حافظ شیرازی" },
+        { label: "پسته خندان", quote: "«لب خندان تو پسته شکسته‌ست / به لب شکر طوطیان بسته‌ست»", poet: "نظامی گنجوی" },
+        { label: "آب حیات خضر", quote: "«لب لعلت که نقد جان در او هست / عجب سرچشمه حیوان در او هست»", poet: "سعدی شیرازی" },
+        { label: "یاقوت مذاب", quote: "«می‌نوش ز دست مهوشان دلخواه / کز لعل لبش روان شود آب حیات»", poet: "خیام نیشابوری" },
       ]
     },
     cheshm: {
       name: "چشم و نگاه",
       core: "چشم",
       satellites: [
-        { label: "نرگس مست", freq: "۸۸٪", quote: "«چشم <strong>نرگس</strong> به شقایق نگران خواهد شد / تا دگر باره صبا با گل خندان چه کند»", poet: "سعدی شیرازی" },
-        { label: "آهوی ختن", freq: "۶۵٪", quote: "«آن چشم سیه که صید دل‌ها کرد / آهوی ختن به عشوه رسوا کرد»", poet: "خاقانی شروانی" },
-        { label: "افسونگر و جادو", freq: "۵۱٪", quote: "«سامری در چشم جادوی تو پنهان گشته است / هر که بیند چشم تو هاروت و ماروتش کند»", poet: "مولانا جلال‌الدین" },
-        { label: "بادام شیرین", freq: "۳۸٪", quote: "«دو بادام پر از آب حیاتش / شکر می‌ریزد از لعل نباتش»", poet: "نظامی گنجوی" },
+        { label: "نرگس مست", quote: "«چشم <strong>نرگس</strong> به شقایق نگران خواهد شد / تا دگر باره صبا با گل خندان چه کند»", poet: "سعدی شیرازی" },
+        { label: "آهوی ختن", quote: "«آن چشم سیه که صید دل‌ها کرد / آهوی ختن به عشوه رسوا کرد»", poet: "خاقانی شروانی" },
+        { label: "افسونگر و جادو", quote: "«سامری در چشم جادوی تو پنهان گشته است / هر که بیند چشم تو هاروت و ماروتش کند»", poet: "مولانا جلال‌الدین" },
+        { label: "بادام شیرین", quote: "«دو بادام پر از آب حیاتش / شکر می‌ریزد از لعل نباتش»", poet: "نظامی گنجوی" },
       ]
     },
     rokh: {
       name: "رخسار و چهره",
       core: "رخ",
       satellites: [
-        { label: "ماه چهارده", freq: "۸۹٪", quote: "«ای یوسف خوش‌نام ما خوش می‌روی بر <strong>بام ما</strong> / ای درشکسته جام ما، ای بردریده دام ما»", poet: "مولانا جلال‌الدین" },
-        { label: "آفتاب تابان", freq: "۷۳٪", quote: "«رویت آفتاب و مویت شب تار / ای رخ تو بهار و روی تو گلزار»", poet: "فرخی سیستانی" },
-        { label: "گل سوری", freq: "۶۰٪", quote: "«گل سوری ز شرم رخسارت / جامه بر تن دریده در گلزار»", poet: "سعدی شیرازی" },
+        { label: "ماه چهارده", quote: "«ای یوسف خوش‌نام ما خوش می‌روی بر <strong>بام ما</strong> / ای درشکسته جام ما، ای بردریده دام ما»", poet: "مولانا جلال‌الدین" },
+        { label: "آفتاب تابان", quote: "«رویت آفتاب و مویت شب تار / ای رخ تو بهار و روی تو گلزار»", poet: "فرخی سیستانی" },
+        { label: "گل سوری", quote: "«گل سوری ز شرم رخسارت / جامه بر تن دریده در گلزار»", poet: "سعدی شیرازی" },
       ]
     },
   };
@@ -1155,7 +1131,7 @@ async function home() {
             .map(
               (s, idx) => `
               <button class="g-sat-bubble ${idx === 0 ? "active" : ""}" data-idx="${idx}">
-                ${esc(s.label)} <span class="g-sat-bubble-freq">${esc(s.freq)}</span>
+                ${esc(s.label)}
               </button>`,
             )
             .join("");
@@ -1190,83 +1166,26 @@ async function home() {
     };
   });
 
-  // ۷. ویجت واژه‌سنج (تحلیل بسامد واژه‌ها با سبک‌ها)
-  const wordFrequencyData = {
-    eshgh: {
-      bars: [
-        { poet: "مولانا", style: "سبک عراقی", count: "۶,۴۳۰", pct: 95 },
-        { poet: "سعدی", style: "سبک عراقی", count: "۱,۱۸۰", pct: 45 },
-        { poet: "حافظ", style: "سبک عراقی", count: "۲۶۵", pct: 30 },
-        { poet: "فردوسی", style: "سبک خراسانی", count: "۴۲", pct: 10 },
-      ],
-      insight: "مولانا با ۶۴۳۰ بار کاربرد واژه «عشق»، پیشتاز بی‌رقیب این مفهوم در ادب فارسی است."
-    },
-    kherad: {
-      bars: [
-        { poet: "فردوسی", style: "سبک خراسانی", count: "۳,۱۵۰", pct: 95 },
-        { poet: "ناصرخسرو", style: "سبک خراسانی", count: "۸۴۰", pct: 50 },
-        { poet: "سنایی", style: "سلجوقی", count: "۲۱۰", pct: 25 },
-        { poet: "حافظ", style: "سبک عراقی", count: "۳۴", pct: 8 },
-      ],
-      insight: "فردوسی با ۳۱۵۰ بار ستایش «خرد»، خردورزی را بنیان جهان‌بینی شاهنامه قرار داده است."
-    },
-    mey: {
-      bars: [
-        { poet: "حافظ", style: "سبک عراقی", count: "۱,۰۵۰", pct: 90 },
-        { poet: "خیام", style: "خراسانی", count: "۱۸۵", pct: 75 },
-        { poet: "خاقانی", style: "سبک آذربایجانی", count: "۴۳۰", pct: 50 },
-        { poet: "سعدی", style: "سبک عراقی", count: "۳۱۰", pct: 40 },
-      ],
-      insight: "حافظ شیرازی «می و باده» را نماد رهایی از ریا و تظاهر در غزل‌های لسان‌الغیب قرار داد."
-    },
-    gham: {
-      bars: [
-        { poet: "بیدل دهلوی", style: "سبک هندی", count: "۱,۲۴۰", pct: 90 },
-        { poet: "خاقانی", style: "سبک آذربایجانی", count: "۹۲۰", pct: 70 },
-        { poet: "حافظ", style: "سبک عراقی", count: "۴۱۰", pct: 45 },
-        { poet: "سعدی", style: "سبک عراقی", count: "۳۸۰", pct: 40 },
-      ],
-      insight: "در سبک هندی با بیدل دهلوی، مفهوم غم به باریک‌اندیشی و تماشای جهان درون تبدیل شد."
-    },
-  };
-
+  // ۷. ویجت واژه‌سنج: هر دکمه جست‌وجوی واقعی همان واژه را باز می‌کند
+  const wordQueries = { eshgh: "عشق", kherad: "خرد", mey: "می", gham: "غم" };
   document.querySelectorAll("#g-word-pills .g-dev-chip").forEach((btn) => {
     btn.onclick = () => {
-      document.querySelectorAll("#g-word-pills .g-dev-chip").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      const key = btn.getAttribute("data-w");
-      const data = wordFrequencyData[key];
-      if (data) {
-        const bars = document.querySelector("#g-word-bars");
-        if (bars) {
-          bars.innerHTML = data.bars
-            .map(
-              (item) => `
-              <div class="g-w-bar-row">
-                <span>${esc(item.poet)} <small style="color:var(--muted); font-size:0.75rem;">(${esc(item.style)})</small></span>
-                <div class="g-w-bar-track"><div class="g-w-bar-fill" style="width: ${item.pct}%;"></div></div>
-                <bdi>${item.count}</bdi>
-              </div>`,
-            )
-            .join("");
-        }
-        const insight = document.querySelector("#g-word-insight");
-        if (insight) insight.textContent = data.insight;
-      }
+      const q = wordQueries[btn.getAttribute("data-w")];
+      if (q) location.hash = "#/search?q=" + encodeURIComponent(q);
     };
   });
 
-  // ۸. ویجت مسیر کاروان ناصرخسرو با نوار پیشرفت مسافت
+  // ۸. ویجت مسیر کاروان ناصرخسرو (نوار = شمارهٔ ایستگاه، نه مسافت)
   const placesData = {
     balkh: {
       title: "ایستگاه نخست · بلخ بامی",
       text: "«به بلخ اندر ندانستیم شکر نعمت ایزد»<br>«ز سر تا پای چون شکر به نعمت در نهان بودم»",
-      sub: "آغاز هجرت بزرگ در سال ۴۳۷ هجری قمری · مسافت طی‌شده: ۱۲۰۰ فرسنگ",
+      sub: "آغاز هجرت بزرگ در سال ۴۳۷ هجری قمری",
     },
     rey: {
       title: "ایستگاه دوم · ری و قزوین",
       text: "«دیدار ری و باروی کهن آن؛ گذار از قزوین و بیل و رسیدن به سرحد آذربایجان»",
-      sub: "شاهراه کاروان‌رو خراسان به باختر ایران · مسافت: ۲۴۰۰ فرسنگ",
+      sub: "شاهراه کاروان‌رو خراسان به باختر ایران",
     },
     tabriz: {
       title: "ایستگاه سوم · تبریز (دیدار با قطران)",
@@ -1276,17 +1195,17 @@ async function home() {
     cairo: {
       title: "ایستگاه چهارم · قاهره مصر (مرکز فاطمیان)",
       text: "«سه سال اقامت در مصر؛ قاهره شهری عظیم و آبادان با دکان‌ها و کاروان‌سراهای شگفت»",
-      sub: "ناصرخسرو در مصر به مرتبه «حجت خراسان» دست یافت · مسافت: ۵۸۰۰ فرسنگ",
+      sub: "ناصرخسرو در مصر به مرتبه «حجت خراسان» دست یافت",
     },
     mecca: {
       title: "ایستگاه پنجم · مکه مکرمه (چهار نوبت حج)",
       text: "«حاجیان آمدند با تعظیم / شاکر از رحمت خدای رحیم»",
-      sub: "قصیده مشهور حج ناصرخسرو و شرح مناسک کعبه · مسافت: ۷۲۰۰ فرسنگ",
+      sub: "قصیده مشهور حج ناصرخسرو و شرح مناسک کعبه",
     },
     yumgan: {
       title: "ایستگاه پایانی · یمگان دره بدخشان",
       text: "«گذشت آن که در بلخ بودم خطیب / کنون اندرین کوهسارم غریب»",
-      sub: "سال‌های غربت و تألیف زادالمسافرین و جامع‌الحکمتین · مسافت کل: ۸۵۰۰ فرسنگ",
+      sub: "سال‌های غربت و تألیف زادالمسافرین و جامع‌الحکمتین",
     },
   };
 
