@@ -753,25 +753,6 @@ async function home() {
 
           <div class="g-pane-body">
             <div class="g-vis-audio">
-              <div class="g-audio-player-mock">
-                <div style="display:flex; justify-content:space-between; align-items:center;">
-                  <span style="font-size:0.88rem; font-weight:700; color:var(--gk-primary);">خوانش غزل با صدای استاد</span>
-                  <span style="font-size:0.78rem; color:var(--muted);"><bdi>01:14 / 03:20</bdi></span>
-                </div>
-                <div class="g-audio-wave-row">
-                  <span class="g-audio-bar" style="height:12px;"></span>
-                  <span class="g-audio-bar" style="height:22px;"></span>
-                  <span class="g-audio-bar" style="height:18px;"></span>
-                  <span class="g-audio-bar" style="height:26px;"></span>
-                  <span class="g-audio-bar" style="height:14px;"></span>
-                  <span class="g-audio-bar" style="height:20px;"></span>
-                  <span class="g-audio-bar" style="height:10px;"></span>
-                </div>
-                <div class="g-ms-card answer" style="margin:0;">
-                  <p class="g-ms-text" style="font-weight:700; color:var(--gk-primary);">«مرا عهدیست با جانان که تا جان در بدن دارم»</p>
-                  <p class="g-ms-text" style="color:var(--muted);">«هواداران کویش را چو جان خویشتن دارم»</p>
-                </div>
-              </div>
               <div style="text-align:center; font-size:0.82rem; color:var(--gk-primary); font-weight:700;">
                 🛡️ ۱۰۰٪ محلی و خصوصی · بدون ذخیره روی سرور و بدون ردیابی
               </div>
@@ -804,52 +785,6 @@ async function home() {
       <p class="more" style="text-align:center; margin-top:20px;">
         <a class="g-btn g-btn-primary" href="#/poets">مشاهده همه ${everyone.length ? fa(everyone.length) + " " : ""}شاعر ➜</a>
       </p>
-    </section>
-
-    <!-- ۵. نوار آمار و ارقام گنجینه (انتقال‌یافته به آخر صفحه) -->
-    <section class="g-stats-section">
-      <div class="g-sec-head">
-        <span class="g-sec-kicker">✦ پهنه داده‌ها</span>
-        <h2 class="g-sec-title">گستره گنجینه در یک نگاه</h2>
-      </div>
-      <div class="g-stats-strip">
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">❦</span>
-          <span class="g-stat-num">۲۴۲</span>
-          <span class="g-stat-lbl">شاعر پارسی‌گوی</span>
-          <div class="g-stat-gauge"><div style="width: 100%;"></div></div>
-        </div>
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">📜</span>
-          <span class="g-stat-num">۱۳۸٬۰۰۰+</span>
-          <span class="g-stat-lbl">شعر با صوت هم‌گام</span>
-          <div class="g-stat-gauge"><div style="width: 95%; background:var(--gk-gold);"></div></div>
-        </div>
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">♙</span>
-          <span class="g-stat-num">۶۶۲</span>
-          <span class="g-stat-lbl">شخصیت شاهنامه و تبار</span>
-          <div class="g-stat-gauge"><div style="width: 80%; background:var(--gk-lapis);"></div></div>
-        </div>
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">♪</span>
-          <span class="g-stat-num">۲۱۲</span>
-          <span class="g-stat-lbl">بحر و وزن عروضی</span>
-          <div class="g-stat-gauge"><div style="width: 75%; background:var(--gk-ruby);"></div></div>
-        </div>
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">✦</span>
-          <span class="g-stat-num">۱۶</span>
-          <span class="g-stat-lbl">آرایه و تشبیه ادبی</span>
-          <div class="g-stat-gauge"><div style="width: 85%;"></div></div>
-        </div>
-        <div class="g-stat-box">
-          <span class="g-stat-icon" aria-hidden="true">⌖</span>
-          <span class="g-stat-num">۲۰۰</span>
-          <span class="g-stat-lbl">شهر و دیار در شعر</span>
-          <div class="g-stat-gauge"><div style="width: 70%; background:var(--gk-gold);"></div></div>
-        </div>
-      </div>
     </section>
 
     <!-- پاورقی بی‌آلایش و پیوند داده‌ها -->
@@ -1449,19 +1384,6 @@ async function home() {
         beats[cur].classList.add("pulse");
         cur = (cur + 1) % beats.length;
       }, 550);
-    };
-  }
-
-  // پخش/توقف شبیه‌ساز صوت
-  const audioMock = document.querySelector(".g-audio-player-mock");
-  if (audioMock) {
-    audioMock.style.cursor = "pointer";
-    audioMock.onclick = () => {
-      const bars = audioMock.querySelectorAll(".g-audio-bar");
-      const isPaused = bars[0]?.style.animationPlayState === "paused";
-      bars.forEach((b) => (b.style.animationPlayState = isPaused ? "running" : "paused"));
-      const lbl = audioMock.querySelector("span");
-      if (lbl) lbl.textContent = isPaused ? "در حال پخش خوانش هم‌گام..." : "خوانش هم‌گام (برای پخش کلیک کنید)";
     };
   }
 
