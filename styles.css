@@ -3322,3 +3322,10 @@ body.is-home.scrolled .bar {
 .g-pane-head {
   flex-wrap: wrap;
 }
+
+@media (max-width: 600px) {
+  .g-pane-head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
