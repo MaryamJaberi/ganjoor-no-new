@@ -3291,3 +3291,34 @@ body.is-home.scrolled .bar {
   margin-top: 16px !important;
   padding: 16px 0 !important;
 }
+
+/* موبایل: هیچ بخشی از خانه از عرض صفحه بیرون نزند.
+   فرزندان ستون .g-landing حداقل‌عرض محتوایشان را تحمیل می‌کردند و کادر جست‌وجو
+   دکمه را بیرون می‌راند (خانه در ۳۹۰ پیکسل ۲۴ پیکسل پهن‌تر از صفحه بود). */
+.g-landing > * {
+  min-width: 0;
+  max-width: 100% !important;
+}
+
+.g-hero-search input {
+  min-width: 0;
+  width: auto;
+  flex: 1 1 auto;
+}
+
+.g-hero-search button {
+  flex: 0 0 auto;
+}
+
+.g-pg-pane,
+.g-pane-head,
+.g-pane-body,
+.g-pane-title-group,
+.g-pane-meta {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.g-pane-head {
+  flex-wrap: wrap;
+}
